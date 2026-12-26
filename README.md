@@ -1,111 +1,105 @@
 <p>
-  <a href="#how-a-ride-works">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="images/readme/cover-still.webp">
-      <img src="images/readme/cover.webp" width="100%" alt="VR City Driving, a city drive that you feel in your back and your seat. Unity 6, PC VR. See the ride">
-    </picture>
-  </a>
+  <a href="#the-garage"><img src="images/readme/cover.svg" width="100%" alt="Sunset Shift, a courier game about a small seaside town. Twelve cars, PC and VR. Unity 6. Open the garage"></a>
 </p>
 
-<img src="images/readme/facts.webp" width="100%" alt="7 events in the vest, 50 signals a second, 2 axes of the seat, 5 gears and a clutch">
+<img src="images/readme/facts.svg" width="100%" alt="12 cars, all different. 10 kinds of jobs. 2 seasons, one button. 3.2 km round the bay">
 
-**A VR city driving simulator where you feel the car with your body: a bHaptics haptic vest and a 2DOF motion platform.**
-You get behind the wheel in a headset, start the engine, press the clutch and learn to pull away. Then comes a route of delivery orders: every city resident is waiting for you at their own point. Acceleration and braking tilt the seat, turns make it roll, and a hit to the bumper reaches your back and chest through the vest. The picture in the headset is only half of the simulator; the other half works with hardware.
+**You are a courier in Amber Bay, a small town by the sea.** Take a job on the phone, drive there, get paid and buy a better car. When the town feels too small, leave it for the highway around the bay. One button turns the warm evening into winter. Another one opens the wings.
 
-<a href="images/cockpit.jpg"><img src="images/readme/cockpit.webp" width="100%" alt="Cockpit view of a city street. The current gear number is shown on the dashboard right in front of your eyes"></a>
+Play it on a monitor with a keyboard, a gamepad or a wheel. Or put on a headset and feel every corner with a haptic vest and a motion platform.
 
-<a href="images/order.jpg"><img src="images/readme/order.webp" width="100%" alt="The current order point is visible from afar: a pillar of light with a marker above it, turned toward the driver"></a>
+## The garage
+
+<a href="images/garage.jpg"><img src="images/readme/garage.svg" width="100%" alt="The garage: a red Comet under the neon sign, its speed, grip and cargo, and all twelve cars in a row below"></a>
+
+All twelve cars are made for this game. Each one has its own cabin, weight, engine sound and temper: Pip leans in the corners, Brute steps out on the throttle, Fjord R pulls itself through the bend.
+
+<img src="images/readme/cars.svg" width="100%" alt="All twelve cars: Pip, Bun, Hopper, Maple, Dusty, Breeze, Pebble, Brute, Monarch, Comet, Vesper S, Fjord R">
+
+<details>
+<summary><b>What the garage says about them</b></summary>
+<br>
+
+| Car | |
+|---|---|
+| **Pip** | Small, slow and impossible to dislike. Fits through any gap in town and forgives every mistake. |
+| **Bun** | Shelves from floor to ceiling. Takes half the street's post in one run, leans in every corner. |
+| **Hopper** | Light nose, short gears and red stitching. Pulls itself out of corners and begs for one more order. |
+| **Maple** | Real ash on the doors and a sofa for a seat. Eggs arrive as eggs. |
+| **Dusty** | An open bed and torque from idle. Snow, sand and bad roads are all the same to it. |
+| **Breeze** | No roof, wire wheels, a wooden rim in your hands. Best at sunset along the quay. |
+| **Pebble** | All the pull at once and not a sound. Batteries in the floor keep it glued to the road. |
+| **Brute** | A big engine, a long bonnet and very little patience. The back axle has its own opinions. |
+| **Monarch** | Two metres of bonnet and a clock you can hear. Passengers fall asleep and tip for it. |
+| **Comet** | Built like a doorstop, flies like one thrown by an angry giant. Parcels must be small and brave. |
+| **Vesper S** | Six cylinders behind the back seat and a tail with opinions. Treat it well and no corner is too tight. |
+| **Fjord R** | Six hundred horses, four driven wheels and room for the dog. Tows a boat without noticing it. |
+
+</details>
+
+## On the road
+
+<a href="images/drift.jpg"><img src="images/readme/drift.svg" width="50%" alt="Vesper S slides into a street of the old town at sunset"></a><a href="images/winter.jpg"><img src="images/readme/winter.svg" width="50%" alt="The same town under snow in the evening, a pickup full of parcels turns at a crossing"></a>
+
+A slide starts only when you pull the handbrake. Hold the angle, and the multiplier climbs up to x10. Hit something, and all the points burn.
+
+<a href="images/highway.jpg"><img src="images/readme/highway.svg" width="100%" alt="Comet passes a taxi and a petrol station on the highway by the sea at 197 km/h"></a>
+
+The Bay Highway runs along the coast, over a causeway with an 800 m straight, round Gull Point and back across the bridge. Most cars take its bends at 150 to 200 km/h.
+
+## Every car can fly
+
+Press the wings button. The sills open, the wings and the tail slide out, two turbines light up. Give full gas and pull up. With the afterburner a short street is enough. Press the button again, and the car finds the highway and lands by itself, with a parachute behind it.
+
+## The job
+
+<a href="images/boat.jpg"><img src="images/readme/boat.svg" width="50%" alt="Fjord R tows a wooden boat past the lighthouse, a bridge and a Ferris wheel are behind"></a><a href="images/cabin.jpg"><img src="images/readme/cabin.svg" width="50%" alt="The view from the seat of Comet: hands on the wheel, green dials, 158 km/h"></a>
+
+| Job | What you do |
+|---|---|
+| **Parcel Run** | bring boxes to several doors before the time is up |
+| **Hot Food** | be there before it gets cold |
+| **Paper Round** | throw newspapers to the doors while you drive |
+| **Handle With Care** | a cake or an old clock, and no sharp braking |
+| **Taxi Ride** | the passenger wants a drift, a nice view or just some peace |
+| **Boat Haul** | the boat swings in every turn, so brake early |
+| **Snow Rescue** | bring hot tea to people stuck in the snow, winter only |
+| **Stunt Double** | drive through the marks for a film scene |
+| **Dream Car** | bring an expensive car to its owner without a scratch |
+| **Parcel Thief** | stay close to the car that took your parcel |
+
+<img src="images/readme/people.svg" width="100%" alt="Fourteen people of Amber Bay: a chef, a fisherman, grandparents, a thief in a mask and the courier">
+
+These people live in Amber Bay. Most of them wait for a parcel, and one of them has just taken yours.
+
+<img src="images/readme/gadgets.svg" width="100%" alt="Eleven gadgets: a hot box, road arrows, a soft nest, a lucky bobble, a dash cam, winter tyres, a smart watch, an amber radar, a roof box, underglow and a big turbo">
+
+Spend some of the money in the gadget shop: a box that keeps food hot, arrows right on the road, winter tyres, a radar for hidden amber, a bigger turbo.
+
+## Feel it in VR
+
+- **Hands.** The driver repeats your real hands. Hold your wheel, and the game finds it and puts the wheel of the car in the same place.
+- **Wheel.** Logitech G29 and MOZA with force feedback, pedals, a shifter, a USB handbrake and even a flight stick for the wings.
+- **Seat.** A 2DOF or 4DOF motion platform gets fresh numbers 200 times a second. It leans back when you accelerate and kicks when you land.
+- **Vest and gloves.** With bHaptics you feel a crash from the front or from the back, and a new message in your hand.
 
 ## My part
 
-A solo project. I made:
+A solo project. I wrote:
 
-- car physics with a manual gearbox and a clutch;
-- telemetry for the motion platform, 50 times a second;
-- the haptic vest, where the side of a hit comes from the contact point;
-- support for the Logitech G29 wheel, pedals and shifter;
-- the tutorial, delivery orders and engine sound.
+- the car physics: four sprung wheels, tyres with their own grip curve, engine, clutch and gears, help in a drift;
+- the flight model and the autopilot that lands the car by itself;
+- ten kinds of jobs, the phone, the map, the shops and the save;
+- traffic that gives way and people who jump aside;
+- the VR mode: hands, force feedback, the vest and the motion platform.
 
-## What the player feels
-
-| Haptic vest | Motion platform |
-|---|---|
-| The vest plays hits, completed orders, new messages and menu presses. The hit side is calculated from the contact point, so a head-on hit and a hit from behind feel different. | The seat follows the car: acceleration pushes it back, braking forward, a turn makes it roll. A collision adds a separate jolt that fades out by itself. |
-| In-game events: **7** | Telemetry rate: **50 Hz** |
-
-Both are connected to live physics: the car's body and its collisions are the only data source for the vest and the platform.
-
-## Haptic vest
-
-The vest is part of the game logic, not a separate layer on top of it. It answers to:
-
-- a hit to the front of the car;
-- a hit to the rear;
-- a completed order;
-- a message from a new customer;
-- touching the tutorial panels.
-
-The side of a hit is found by converting the contact point into the car's local coordinates. So the vest hits exactly where the impact happened instead of playing one generic pattern for any touch.
-
-## Motion platform
-
-The platform gets telemetry directly from the car physics, without an intermediate game layer.
-
-- **Pitch** comes from longitudinal acceleration: accelerating tilts the seat back, braking tilts it forward.
-- **Roll** comes from lateral acceleration, i.e. the real side G-force in a turn.
-- **Impact** adds a separate pitch impulse and a random roll based on the collision force, then smoothly fades out by itself.
-- **Limits** keep both angles within 10° and smooth them so the seat does not jerk on small bumps.
-
-The data goes to the platform app through shared memory every 20 milliseconds, i.e. 50 times per second. Sending runs in a separate thread and does not affect frame rate, and the game needs no drivers and no network.
-
-## Customers
-
-<a href="images/customer-1.jpg"><img src="images/readme/customer-1.webp" width="25%" alt="Order 1"></a><a href="images/customer-2.jpg"><img src="images/readme/customer-2.webp" width="25%" alt="Order 2"></a><a href="images/customer-3.jpg"><img src="images/readme/customer-3.webp" width="25%" alt="Order 3"></a><a href="images/customer-4.jpg"><img src="images/readme/customer-4.webp" width="25%" alt="Order 4"></a>
-
-Each customer appears on the cockpit panel together with their marker on the city map. Once the order is done, the portrait, the marker and the route target all change.
-
-## How a ride works
-
-**Tutorial.** The player goes through a chain of panels, and each one waits for the actual action rather than a "next" button: press the clutch and shift into first gear, press the gas, press the brake. Until the action is done, the next panel does not appear, so you cannot start driving without figuring out the gearbox.
-
-**Orders.** There are four delivery points, and only one is active at a time. As soon as the car gets there, the vest plays the order-completed feedback, and the next portrait and marker turn on. After the fourth point, the final text appears on screen.
-
-**Markers.** The pointers above the city always face the camera and grow with distance so that a far target stays readable from the cockpit.
-
-## Gearbox
-
-The car will not drive "by itself": movement fully depends on the clutch and the gear.
-
-- Gears shift only with the clutch pressed, between neutral, reverse and five forward gears.
-- Engine RPM is calculated from the rear wheel RPM through the gear ratio and the final drive. In neutral and with the clutch pressed, it drops to idle.
-- Each gear has its own speed cap. Shift down at too high a speed and forced braking kicks in, with the gas disabled for that time.
-- Traction depends on RPM: below 1500 and above 5500 the torque is cut, the optimal range is 1500 to 4500.
-- You cannot pull away in fourth: in a high gear at low speed, power drops to 10–30%.
-- Steering is sharper the slower the car goes.
-
-| Gear | R | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|---|
-| Speed cap, km/h | 8 | 10 | 20 | 30 | 40 | 50 |
-
-## Controls
-
-| Keyboard | Action |
-|---|---|
-| `W` / `S` | gas and brake |
-| `A` / `D` | steering |
-| `Space` | handbrake |
-| `Left Shift` | clutch |
-| `E` / `Q` | gear up and down |
-
-There is also a version for the **Logitech G29**: the wheel, three pedals and the seven-position shifter. The gear is engaged with the physical lever, and releasing the lever returns to neutral. This version has six gears with a speed cap of up to 180 km/h.
-
-## Sound
-
-The engine sound is built from three layers: start, idle and acceleration. The layers crossfade based on RPM, speed and throttle position, and the acceleration pitch follows the RPM.
+The cars and the town are made for this game too. The town is built from one set of modules, and one shader puts snow on everything that looks up.
 
 ## Tech
 
-Unity 6 (URP), C#, OpenXR, XR Interaction Toolkit, bHaptics SDK2, 2DOF motion platform, Logitech G29 SDK, Input System. PC VR, Windows.
+Unity 6 (URP), C#, OpenXR, XR Hands, XR Interaction Toolkit, Input System, bHaptics SDK2, Logitech G29 SDK, DirectInput. Windows, PC and PC VR.
+
+**Status:** in development. Hand tracking, MOZA wheels, the flight stick and the new platform modes were tested only with emulated devices so far.
 
 ## Source code
 
